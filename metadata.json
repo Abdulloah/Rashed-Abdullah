@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Financial Analyst",
+  "description": "An advanced financial modeling, valuation, and analysis tool. Input historical financial data, define assumptions, and generate pro-forma statements, a Discounted Cash Flow (DCF) valuation, and key financial ratios. Leverage the Gemini API for an AI-powered qualitative analysis of your results.",
+  "requestFramePermissions": []
+}
