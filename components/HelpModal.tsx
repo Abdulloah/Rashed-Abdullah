@@ -1,4 +1,3 @@
-
 import React from 'react';
 import { XCircleIcon } from './icons/Icons';
 
@@ -64,6 +63,55 @@ const HelpModal: React.FC<HelpModalProps> = ({ onClose }) => {
                             <h3 className="text-base font-bold text-sky-400 mb-1">Reporting</h3>
                             <p className="text-slate-300 text-sm leading-relaxed">
                                 Auto-generated reports, creates narratives and explanations.
+                            </p>
+                        </div>
+
+                        <div>
+                            <h3 className="text-base font-bold text-sky-400 mb-1">Automated Variance Analysis</h3>
+                            <p className="text-slate-300 text-sm leading-relaxed">
+                                Automate variance analysis against budget.
+                            </p>
+                        </div>
+
+                        <div>
+                            <h3 className="text-base font-bold text-sky-400 mb-1">KPI Generation</h3>
+                            <p className="text-slate-300 text-sm leading-relaxed">
+                                Generate KPI summaries.
+                            </p>
+                        </div>
+
+                        <div>
+                            <h3 className="text-base font-bold text-sky-400 mb-1">Accounts Payable</h3>
+                            <p className="text-slate-300 text-sm leading-relaxed">
+                                Speed up Accounts Payable workflows.
+                            </p>
+                        </div>
+
+                        <div>
+                            <h3 className="text-base font-bold text-sky-400 mb-1">Accounts Receivable</h3>
+                            <p className="text-slate-300 text-sm leading-relaxed">
+                                Speed up Accounts Receivable workflows.
+                            </p>
+                        </div>
+
+                        <div>
+                            <h3 className="text-base font-bold text-sky-400 mb-1">Budget Memos</h3>
+                            <p className="text-slate-300 text-sm leading-relaxed">
+                                Auto-draft monthly budget memos.
+                            </p>
+                        </div>
+
+                        <div>
+                            <h3 className="text-base font-bold text-sky-400 mb-1">Corporate Compliance & Risk Management</h3>
+                            <p className="text-slate-300 text-sm leading-relaxed">
+                                Ensure regulatory adherence and proactively mitigate financial risks.
+                            </p>
+                        </div>
+
+                        <div>
+                            <h3 className="text-base font-bold text-sky-400 mb-1">One click Help modal component</h3>
+                            <p className="text-slate-300 text-sm leading-relaxed">
+                                Instant access to platform documentation and financial due diligence resources.
                             </p>
                         </div>
                     </div>
